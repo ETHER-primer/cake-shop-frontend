@@ -1,0 +1,378 @@
+/* Base Layout */
+.container {
+    min-height: 100vh;
+    background: #fafafa;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Navbar Global */
+.navbar {
+    background: white;
+    padding: 16px 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f2f2f2;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    color: #e91e8c;
+    font-weight: 700;
+    margin: 0;
+    cursor: pointer;
+}
+
+.navLinks {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.navLink {
+    font-size: 14px;
+    color: #666;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.2s;
+    position: relative;
+}
+
+.navLink:hover {
+    color: #e91e8c;
+}
+
+.navIcon {
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+}
+
+/* Buttons */
+.cartBtn {
+    padding: 10px 22px;
+    background: #e91e8c;
+    color: white;
+    border: none;
+    border-radius: 24px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cartBtn:hover {
+    background: #d8157c;
+}
+
+.logoutBtn {
+    padding: 10px 24px;
+    background: white;
+    color: #666;
+    border: 1px solid #e5e5e5;
+    border-radius: 24px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.logoutBtn:hover {
+    background: #f5f5f5;
+    color: #000;
+}
+
+/* Top Welcome Header (Sesuai Desain: Sebar Kiri Kanan) */
+.welcomeSection {
+    background: white;
+    padding: 48px 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    border-bottom: 1px solid #f2f2f2;
+    margin-left: -1000px;
+}
+
+.welcomeSpacer {
+    width: 320px;
+    flex-shrink: 0;
+}
+
+.welcomeContent {
+    flex: 1;
+    text-align: center;
+}
+
+.welcomeText {
+    color: #e91e8c;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0 0 6px 0;
+}
+
+.mainTitle {
+    font-size: 32px;
+    color: #111;
+    margin: 0 0 8px 0;
+    font-weight: 700;
+}
+
+.subTitle {
+    font-size: 14px;
+    color: #888;
+    margin: 0;
+}
+
+/* Search Box (Putih Terang Bersih Sesuai Desain) */
+.searchContainer {
+    position: relative;
+    width: 320px;
+    margin-right: 16px;
+}
+
+.searchInput {
+    width: 100%;
+    padding: 12px 44px 12px 18px;
+    border-radius: 24px;
+    border: 1px solid #e2e8f0;
+    background: #f8fafc;
+    font-size: 14px;
+    color: #333;
+    outline: none;
+}
+
+.searchInput:focus {
+    border-color: #e91e8c;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(233, 30, 140, 0.1);
+}
+
+.searchIcon {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: #94a3b8;
+    display: flex;
+    align-items: center;
+}
+
+/* Main Content Full View */
+.mainContent {
+    padding: 40px 64px;
+}
+
+.productSection {
+    width: 100%;
+}
+
+.productHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.productTitle {
+    font-size: 22px;
+    color: #111;
+    font-weight: 700;
+    margin: 0;
+}
+
+.sortContainer {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.sortLabel {
+    font-size: 14px;
+    color: #666;
+}
+
+.sortSelect {
+    padding: 8px 18px;
+    border-radius: 20px;
+    border: none;
+    background: #e91e8c;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    outline: none;
+    color: white;
+}
+
+/* Product Card List (Gaya Baris Horizontal Lembut) */
+.productList {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.productCard {
+    background: white;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid #f0f0f0;
+    cursor: pointer;
+    transition: cubic-bezier(0.4, 0, 0.2, 1) 0.2s;
+}
+
+.productCard:hover {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    border-color: #e2e8f0;
+}
+
+.productImageContainer {
+    width: 140px;
+    height: 140px;
+    border-radius: 8px;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: #f8fafc;
+}
+
+.productImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.imagePlaceholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 44px;
+    color: #cbd5e1;
+    background: #f1f5f9;
+}
+
+/* Info & Text Content */
+.productInfo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+}
+
+.productBadges {
+    margin-bottom: 6px;
+}
+
+.categoryBadge {
+    font-size: 12px;
+    color: #e91e8c;
+    font-weight: 600;
+}
+
+.productName {
+    font-size: 18px;
+    color: #111;
+    font-weight: 700;
+    margin: 0 0 6px 0;
+}
+
+.productDescription {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+    margin: 0 0 8px 0;
+    max-width: 80%;
+}
+
+.productStock {
+    font-size: 12px;
+    color: #999;
+    margin: 0;
+}
+
+/* Action Area (Kanan Ujung) */
+.productActions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 12px;
+    min-width: 160px;
+}
+
+.productPrice {
+    font-size: 20px;
+    color: #e91e8c;
+    font-weight: 700;
+    margin: 0;
+}
+
+.cartIconSmall {
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+
+/* Extra Component Utils */
+.empty {
+    text-align: center;
+    padding: 60px;
+    font-size: 15px;
+    color: #888;
+    background: white;
+    border-radius: 16px;
+    border: 1px solid #eaeaea;
+}
+
+.badge {
+    position: absolute;
+    top: -6px;
+    right: -8px;
+    background: #ef4444;
+    color: white;
+    border-radius: 10px;
+    padding: 2px 6px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.addToCartBtn {
+    padding: 10px 24px;
+    background: #e91e8c;
+    color: white;
+    border: none;
+    border-radius: 24px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.2s;
+}
+
+.addToCartBtn:hover {
+    background: #d8157c;
+}
+
+.cartIconSmall {
+    font-size: 16px; /* Ukuran ikon keranjang */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+.addToCartBtn .btnText {
+    white-space: nowrap;
+}
